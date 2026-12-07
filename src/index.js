@@ -319,7 +319,7 @@ async function apply(ctx, rawConfig) {
 
     register({
       name: 'github_list_issues',
-      description: 'List issues in a GitHub repository. Pull requests are not included by default.',
+      description: 'List issues in a repository. GitHub treats every pull request as an issue, so items carrying a pull_request field are pull requests; filter them out when only issues are wanted.',
       parameters: {
         owner: { type: 'string', description: 'Repository owner. Defaults to the configured defaultOwner.' },
         repo: { type: 'string', description: 'Repository name. Defaults to the configured defaultRepo.' },

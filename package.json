@@ -31,11 +31,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/loser-student-3/dsh-github-bridge-new.git"
+    "url": "git+https://github.com/tachi-sheri/dsh-github-bridge-new.git"
   },
-  "homepage": "https://github.com/loser-student-3/dsh-github-bridge-new#readme",
+  "homepage": "https://github.com/tachi-sheri/dsh-github-bridge-new#readme",
   "bugs": {
-    "url": "https://github.com/loser-student-3/dsh-github-bridge-new/issues"
+    "url": "https://github.com/tachi-sheri/dsh-github-bridge-new/issues"
   },
   "dsh": {
     "bundle": {

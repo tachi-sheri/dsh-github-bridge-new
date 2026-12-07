@@ -2,7 +2,7 @@
 
 DeepSeek Harness（DSH）插件：让智能体直接读写 GitHub —— 仓库、issue、Pull Request、文件内容、搜索，以及任意 REST 调用。登录复用你已经开着的浏览器会话，不用手输密码。
 
-> 这是 [`dsh-github-bridge`](https://www.npmjs.com/package/dsh-github-bridge) 的适配分支（fork），为 **DSH 0.2.2** 重写，并新增了浏览器登录路径。上游来源与改动见 [来源](#来源与许可)。
+> 这是 [`gaolei-mark43/dsh-github-bridge`](https://github.com/gaolei-mark43/dsh-github-bridge)（npm 上的 `dsh-github-bridge`）的适配分支（fork），为 **DSH 0.2.2** 重写，并新增了浏览器登录路径。上游来源与改动见 [来源](#来源与许可)。
 
 ## 特性
 
@@ -71,11 +71,17 @@ GitHub 的网页登录态不是 API 令牌：`api.github.com` 只认 token；而
 
 ## 来源与许可
 
-本仓库是 **`dsh-github-bridge`** 的衍生作品：
+本仓库是 **`dsh-github-bridge`** 的衍生作品。上游信息：
 
-- 上游包：[`dsh-github-bridge`](https://www.npmjs.com/package/dsh-github-bridge) `0.1.1`（MIT），维护者 `leigao6 <656634739@qq.com>`；
-- 上游功能：OAuth 设备码登录 + `github_*` 工具 + 设置页认证卡片；
-- 本分支在 `0.1.1` 的基础上按 DSH `0.2.2` 重写，改动见下。
+| 项 | 值 |
+|---|---|
+| 上游源码 | <https://github.com/gaolei-mark43/dsh-github-bridge>（MIT） |
+| 取材版本 | 上游 `main` 的 commit `959de3cf233c38c5974a6771aeb46d75c13ab83d`（`0.1.1`，2026-08-17） |
+| npm 包 | [`dsh-github-bridge`](https://www.npmjs.com/package/dsh-github-bridge) `0.1.1`，npm 发布者 `leigao6` |
+| 上游功能 | OAuth 设备码登录 + `github_*` 工具 + 设置页认证卡片 |
+| 介绍文章 | 夜雨飘零《[dsh-github-bridge：连接 DSH 与 GitHub 的插件](https://blog.yeyupiaoling.cn/article/1788301013855)》，2026-09-02 |
+
+本分支在 `0.1.1` 的源码基础上按 DSH `0.2.2` 重写，改动见下表。上游维护者身份未在公开资料中单独署名（该介绍文章也有同样的说明），因此这里按仓库所有者 `gaolei-mark43` 与 npm 发布者 `leigao6` 分别记录。
 
 沿用上游的 MIT 许可，见 [LICENSE](LICENSE)。仓库图标为本仓库自绘，不含第三方商标。
 

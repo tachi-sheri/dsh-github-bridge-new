@@ -4,9 +4,9 @@ Gives DSH's agent a working set of GitHub tools and a sign-in path that leans on
 the browser you are already signed into, instead of making you paste a password
 or register an OAuth App.
 
-This is a fork of the npm package `dsh-github-bridge` (MIT, by leigao6), ported
-to DSH 0.2.2 and extended with the browser sign-in path; the package page lists
-which parts were replaced.
+This is a fork of `gaolei-mark43/dsh-github-bridge` (npm `dsh-github-bridge`
+0.1.1, MIT), ported to DSH 0.2.2 and extended with the browser sign-in path; the
+package page lists which parts were replaced.
 
 ## What it adds
 

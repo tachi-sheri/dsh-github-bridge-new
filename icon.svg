@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="GitHub bridge">
+  <path d="M8 24V17a10 10 0 0 1 20 0v7" fill="none" stroke="#4a72b8" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M5.5 27h25" stroke="#7fa6e0" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="18" cy="7" r="2.4" fill="#7fa6e0"/>
+  <circle cx="8" cy="24" r="2.2" fill="#4a72b8"/>
+  <circle cx="28" cy="24" r="2.2" fill="#4a72b8"/>
+</svg>

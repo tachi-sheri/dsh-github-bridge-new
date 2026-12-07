@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub 桥接",
+    "description": "在 DSH 里操作 GitHub：用 github_* 工具读写仓库、issue、Pull Request、文件，做搜索和任意 REST 调用。登录直接复用你已经开着的浏览器会话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

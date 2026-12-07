@@ -1,0 +1,23 @@
+# dsh-github-bridge-new bundle patch.
+# Inserted into the composed profile tree when the bundle is installed.
+- insert:
+    - id: github-bridge-new
+      name: dsh-github-bridge-new
+      config:
+        # Credential reference (POSIX identifier) that holds the GitHub token.
+        # The token itself lives in the DSH credential store, never in config.
+        tokenEnv: GITHUB_TOKEN
+        # GitHub REST endpoint. Override for GitHub Enterprise Server.
+        baseUrl: https://api.github.com
+        # OAuth host used by the device-flow sign-in.
+        oauthBaseUrl: https://github.com
+        # OAuth App client id; empty means device flow is unavailable and the
+        # browser sign-in path is the default.
+        clientId: ""
+        # OAuth scopes / token scopes requested at sign-in.
+        scopes: repo
+        # Browser used by the sign-in path (windows: msedge, chrome, firefox).
+        browser: msedge
+        # Optional defaults so tools can omit owner/repo.
+        defaultOwner: ""
+        defaultRepo: ""

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-github-bridge-new",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness plugin: GitHub tools (repos, issues, PRs, files, search) with sign-in from the browser session you are already logged into. Adapted from dsh-github-bridge for DSH 0.2.2.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "github",
+    "issues",
+    "pull-requests"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loser-student-3/dsh-github-bridge-new.git"
+  },
+  "homepage": "https://github.com/loser-student-3/dsh-github-bridge-new#readme",
+  "bugs": {
+    "url": "https://github.com/loser-student-3/dsh-github-bridge-new/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub bridge",
+    "description": "Work with GitHub from DSH: repositories, issues, pull requests, files, search, and raw REST calls through github_* tools. Signs in with the browser session you already have open.",
+    "detail": "docs/DETAIL.md"
+  }
+}
